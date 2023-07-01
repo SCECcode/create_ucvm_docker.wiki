@@ -30,6 +30,8 @@ docker container
 
 ## cleanup images
 
+docker rmi $(docker images -a -q)
+
 docker rmi $(docker images -f dangling=true -q )
 docker rmi $(docker images -f dangling=true -q ) -f
 
